@@ -6,10 +6,6 @@ When a new client signs up, this workflow handles everything automatically — w
 
 🔗 **Live demo:** [demo.lutismart.de/onboarding](https://demo.lutismart.de/onboarding)
 
-▶️ **Demo video:**
-
-[![Client Onboarding Bot demo video](https://img.youtube.com/vi/I2y7R5N0rng/maxresdefault.jpg)](https://www.youtube.com/watch?v=I2y7R5N0rng)
-
 ---
 
 ## 🎯 What it does
